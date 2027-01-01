@@ -10,12 +10,12 @@ const menu = [
       {
         name: "150 GR",
         description: "Ekmek arası kavurma",
-        price: "640 TL",
+        price: "685 TL",
       },
       {
         name: "200 GR",
         description: "Ekmek arası kavurma",
-        price: "835 TL",
+        price: "890 TL",
       },
     ],
   },
@@ -26,84 +26,17 @@ const menu = [
       {
         name: "100 GR",
         description: "Porsiyon kavurma",
-        price: "555 TL",
+        price: "595 TL",
       },
       {
         name: "150 GR",
         description: "Porsiyon kavurma",
-        price: "725 TL",
+        price: "795 TL",
       },
       {
         name: "200 GR",
         description: "Porsiyon kavurma",
-        price: "935 TL",
-      },
-    ],
-  },
-
-  {
-    category: "EKSTRALAR",
-    items: [
-      {
-        name: "Patates Kızartması",
-        description: "Çıtır patates kızartması",
-        price: "160 TL",
-      }
-    ],
-  },
-
-  {
-    category: "İÇECEKLER",
-    items: [
-      {
-        name: "Coca Cola",
-        description: "330 ml",
-        price: "100 TL",
-      },
-      {
-        name: "Sprite",
-        description: "330 ml",
-        price: "100 TL",
-      },
-      {
-        name: "Fanta",
-        description: "330 ml",
-        price: "100 TL",
-      },
-      {
-        name: "Fuse Tea",
-        description: "Limon / Şeftali - 350 ml",
-        price: "100 TL",
-      },
-      {
-        name: "Soda",
-        description: "200 ml",
-        price: "60 TL",
-      },
-      {
-        name: "Şalgam",
-        description: "Acılı / Acısız - 300 ml",
-        price: "85 TL",
-      },
-      {
-        name: "Su",
-        description: "500 ml",
-        price: "30 TL",
-      },
-      {
-        name: "Ayran Kutu",
-        description: "285 ml",
-        price: "75 TL",
-      },
-      {
-        name: "Şişe Ayran",
-        description: "245 ml",
-        price: "85 TL",
-      },
-      {
-        name: "Açık Ayran",
-        description: "Taze servis",
-        price: "70 TL",
+        price: "995 TL",
       },
     ],
   },
@@ -114,34 +47,102 @@ const menu = [
       {
         name: "110 GR",
         description: "Karamelize Soğan Salatalık Turşusu Çedar Peyniri Ve Patates ile Servis Edilir",
-        price: "560 TL",
+        price: "595 TL",
       },
     ],
   },
 
+  {
+    category: "EKSTRALAR",
+    items: [
+      {
+        name: "Patates Kızartması",
+        description: "Çıtır patates kızartması",
+        price: "180 TL",
+      },
+      {
+        name: "Pide",
+        description: "Taze & Sıcak Pide",
+        price: "30 TL",
+      },
+      {
+        name: "Pilav",
+        description: "Tane & Lezzetli Pilav",
+        price: "120 TL",
+      }
+    ],
+  },
   
-    
-  
-
   {
     category: "TATLILAR",
     items: [
       {
         name: "Hayrabolu Tatlısı",
         description: "Bol Tahin Ve Yer Fıstığı İle Birlikte Servis Edilir",
-        price: "140 TL",
-      },
-      {
-        name: "Kavurma Sonrası Tatlısı",
-        description:
-          "Mevsim Yeşillikleri Ve Yer fıstığı İle Hazırlanan Eşsiz Lezzet",
         price: "190 TL",
       },
       {
-        name: "Profesyonel Sütlaç",
+        name: "Fırın Sütlaç",
         description: "Geleneksel Fırınlanmış Sütlaç",
-        price: "190 TL",
+        price: "225 TL",
       },
+    ],
+  },
+
+  {
+    category: "İÇECEKLER",
+    items: [
+      {
+        name: "Coca Cola",
+        description: "330 ml",
+        price: "85 TL",
+      },
+      {
+        name: "Sprite",
+        description: "330 ml",
+        price: "85 TL",
+      },
+      {
+        name: "Fanta",
+        description: "330 ml",
+        price: "85 TL",
+      },
+      {
+        name: "Fuse Tea",
+        description: "Limon / Şeftali - 350 ml",
+        price: "85 TL",
+      },
+      {
+        name: "Kutu Ayran",
+        description: "285 ml",
+        price: "60 TL",
+      },
+      {
+        name: "Şişe Ayran",
+        description: "245 ml",
+        price: "70 TL",
+      },
+      {
+        name: "Açık Ayran",
+        description: "Taze servis",
+        price: "55 TL",
+      },
+      {
+        name: "Şalgam",
+        description: "Acılı / Acısız - 300 ml",
+        price: "70 TL",
+      },
+      {
+        name: "Su",
+        description: "500 ml",
+        price: "30 TL",
+      },
+      {
+        name: "Soda",
+        description: "200 ml",
+        price: "50 TL",
+      },
+      
     ],
   },
 ];
